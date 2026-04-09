@@ -1,0 +1,10 @@
+crewai==0.30.11
+langchain-google-genai
+python-dotenv
+pandas
+geopy
+pydantic
+streamlit
+folium
+streamlit-folium
+plotly
